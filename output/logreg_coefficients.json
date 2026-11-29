@@ -1,0 +1,39 @@
+{
+  "features": [
+    "amount",
+    "hour",
+    "txn_velocity_1h",
+    "distance_from_home_km",
+    "merchant_risk_score",
+    "is_new_merchant",
+    "account_age_days"
+  ],
+  "weights": [
+    1.70686,
+    0.07579,
+    2.02804,
+    2.79218,
+    1.33115,
+    1.05858,
+    -3.76097
+  ],
+  "intercept": -10.27453,
+  "scaler_mean": [
+    78.88261,
+    14.0388,
+    0.70353,
+    16.79418,
+    0.2971,
+    0.10107,
+    808.98557
+  ],
+  "scaler_scale": [
+    123.93908,
+    5.25722,
+    1.03088,
+    33.50775,
+    0.17172,
+    0.30142,
+    796.20324
+  ]
+}
